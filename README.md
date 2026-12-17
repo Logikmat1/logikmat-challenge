@@ -10,6 +10,8 @@ Dies ist ein einzelnes verschlüsseltes Festplatten-Abbild. Darin liegt ein **Ge
 
 `logikmat_challenge_16122026.img`
 
+**Download:** Die Datei liegt im **Release v1** dieses Repos (rechts auf der Repo-Seite unter „Releases“, dort unter „Assets“). Direktlink: https://github.com/Logikmat1/logikmat-challenge/releases/download/v1/logikmat_challenge_16122026.img
+
 - Größe: 436.207.616 Bytes (416 MiB)
 - SHA-256 der Datei: `434b0f7291263b1438d80f0f4c0a2ba972d2779f245e46bc20c09d4d7cd11740`
 
@@ -35,6 +37,8 @@ This is a single encrypted disk image. It holds a **secret** chosen by its owner
 ## The file
 
 `logikmat_challenge_16122026.img`
+
+**Download:** The file is in **release v1** of this repo (on the repo page, right side under "Releases", then "Assets"). Direct link: https://github.com/Logikmat1/logikmat-challenge/releases/download/v1/logikmat_challenge_16122026.img
 
 - Size: 436,207,616 bytes (416 MiB)
 - SHA-256 of the file: `434b0f7291263b1438d80f0f4c0a2ba972d2779f245e46bc20c09d4d7cd11740`
